@@ -1,0 +1,24 @@
+{
+  "date": "YYYY-MM-DD",
+  "words": [
+    {
+      "word": "example",
+      "definition": "词义解释",
+      "pronunciation": "发音",
+      "example_sentences": [
+        "例句1",
+        "例句2"
+      ],
+      "timestamp": "收集时间"
+    }
+  ],
+  "sentences": [
+    {
+      "sentence": "完整句子",
+      "translation": "中文翻译",
+      "context": "语境说明",
+      "timestamp": "收集时间"
+    }
+  ]
+}
+
